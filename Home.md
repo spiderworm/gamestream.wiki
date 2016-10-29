@@ -1,6 +1,6 @@
 # Getting to know GameStream
-* [Purpose]
-* [Use Cases]
+* [Purpose](./Purpose)
+* [Use Cases](./UseCases)
 
 # Tutorials
 * [Creating a New Multiplayer Game]
