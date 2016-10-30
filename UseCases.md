@@ -6,7 +6,7 @@ GameStream has one goal and one goal only: to get application and game state fro
 
 The web is chock-full of great single-player HTML5 games that would make great multiplayer games. There can be a number of technical challenges to adding multiplayer functionality to single-player games, including dedicated IPs, server hardware, and and GameStream can help easily solve those.
 
-For more information, take a look at the article where [we take an existing game and add multiplayer features to it](./articles/tetris-to-multiplayer).
+For more information, take a look at the article where [we take an existing game and add multiplayer features to it](./articles/making-tetris-multiplayer).
 
 ## You can use GameStream to make your game multi-player from the start
 
